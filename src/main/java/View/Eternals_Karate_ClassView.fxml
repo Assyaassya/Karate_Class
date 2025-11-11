@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<!-- 
+  PERBAIKAN: 
+  fx:controller sekarang menunjuk ke path lengkap Controller Anda
+-->
+<BorderPane prefHeight="450.0" prefWidth="750.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" 
+    fx:controller="com.mycompany.eternals_karate_class.Eternals_Karate_ClassController">
+    <stylesheets>
+        <URL value="@eternals_karate_classview.css" />
+    </stylesheets>
+    <top>
+        <VBox prefHeight="80.0" styleClass="header-bar" BorderPane.alignment="CENTER">
+            <children>
+                <Label alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="header-title" text="PROGRAM KELAS BELA DIRI KARATE - DOJO ETERNALS TEAM KARAWANG" textAlignment="CENTER">
+                    <font>
+                        <Font name="ArtifaktElement-Black" size="16.0" />
+                    </font>
+                </Label>
+            </children>
+            <padding>
+                <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+            </padding>
+        </VBox>
+    </top>
+    <left>
+        <VBox prefWidth="250.0" styleClass="sidebar" spacing="10.0" BorderPane.alignment="TOP_LEFT">
+            <children>
+                <Button fx:id="basicClassButton" onAction="#handleBasicClass" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" styleClass="nav-button-selected" text="ETERNALS BASIC CLASS" />
+                <Button fx:id="intermediateClassButton" onAction="#handleIntermediateClass" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" styleClass="nav-button" text="ETERNALS INTERMEDIATE CLASS" />
+                <Button fx:id="advanceClassButton" onAction="#handleAdvanceClass" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" styleClass="nav-button" text="ETERNALS ADVANCE CLASS" />
+                <Button fx:id="competitionClassButton" onAction="#handleCompetitionClass" mnemonicParsing="false" prefHeight="60.0" prefWidth="250.0" styleClass="nav-button" text="ETERNALS COMPETITION CLASS" />
+                
+                <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="quote-text" text="“Kamu tidak bersaing dengan orang lain, kamu bersaing dengan dirimu yang kemarin.”" wrappingWidth="210.0">
+                    <VBox.margin>
+                        <Insets left="20.0" right="20.0" top="15.0" />
+                    </VBox.margin>
+                </Text>
+            </children>
+            <padding>
+                <Insets bottom="10.0" top="10.0" />
+            </padding>
+        </VBox>
+    </left>
+    <center>
+        <VBox styleClass="main-content" BorderPane.alignment="CENTER">
+            <children>
+                <HBox alignment="CENTER_LEFT" prefHeight="40.0" spacing="20.0" styleClass="crud-bar">
+                    <children>
+                        <Button fx:id="createButton" onAction="#handleCreateAction" mnemonicParsing="false" text="CREATE" />
+                        <Button fx:id="readButton" onAction="#handleReadAction" mnemonicParsing="false" text="READ" />
+                        <Button fx:id="updateButton" onAction="#handleUpdateAction" mnemonicParsing="false" text="UPDATE" />
+                        <Button fx:id="deleteButton" onAction="#handleDeleteAction" mnemonicParsing="false" text="DELETE" />
+                    </children>
+                    <padding>
+                        <Insets left="20.0" right="20.0" top="10.0" />
+                    </padding>
+                </HBox>
+                
+                <HBox prefHeight="30.0">
+                    <children>
+                        <!-- Saya tambahkan fx:id di sini agar bisa diubah Controller -->
+                        <Text fx:id="contentTitleText" styleClass="content-title" strokeType="OUTSIDE" strokeWidth="0.0" text="=== ETERNALS COMPETITION CLASS ===">
+                            <HBox.margin>
+                                <Insets left="20.0" />
+                            </HBox.margin>
+                            <font>
+                                <Font name="System Bold" size="14.0" />
+                            </font>
+                        </Text>
+                    </children>
+                    <VBox.margin>
+                        <Insets top="10.0" />
+                    </VBox.margin>
+                </HBox>
+                
+                <VBox spacing="10.0">
+                    <Text fx:id="instructionText1" styleClass="instruction-text-1" strokeType="OUTSIDE" strokeWidth="0.0" text="1. Klik 'CREATE' untuk tambah peserta">
+                        <font><Font name="System Italic" size="18.0" /></font>
+                        <VBox.margin><Insets left="40.0" top="20.0" /></VBox.margin>
+                    </Text>
+                    <Text fx:id="instructionText2" styleClass="instruction-text-2" strokeType="OUTSIDE" strokeWidth="0.0" text="2. Klik 'READ' untuk lihat di konsol">
+                        <font><Font name="System Italic" size="19.0" /></font>
+                        <VBox.margin><Insets left="40.0" /></VBox.margin>
+                    </Text>
+                </VBox>
+
+                <VBox alignment="BOTTOM_RIGHT" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Button fx:id="exitButton" onAction="#handleExitAction" mnemonicParsing="false" prefHeight="60.0" prefWidth="150.0" styleClass="exit-button" text="KELUAR">
+                            <font>
+                                <Font name="System Bold" size="19.0" />
+                            </font>
+                            <VBox.margin>
+                                <Insets bottom="20.0" right="20.0" />
+                            </VBox.margin>
+                        </Button>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>

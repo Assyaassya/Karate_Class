@@ -1,0 +1,70 @@
+.header-bar {
+    -fx-background-color: LIGHTSTEELBLUE;
+}
+
+.header-title {
+    -fx-background-color: GREY;
+    -fx-text-fill: #f5f6ef;
+}
+
+.sidebar {
+    -fx-background-color: LIGHTSTEELBLUE;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 14px;
+}
+
+.nav-button-selected {
+    -fx-background-color: CADETBLUE;
+    -fx-font-size: 14px;
+}
+
+.quote-text {
+    -fx-font-style: italic;
+    -fx-fill: #333333;
+}
+
+.main-content {
+    -fx-background-color: WHITE;
+}
+
+.crud-bar {
+    /* (bisa ditambahkan style) */
+}
+
+.content-title {
+    -fx-fill: #aa2200;
+    -fx-font-weight: bold;
+    -fx-font-size: 14.0px;
+}
+
+.instruction-text-1 {
+    -fx-fill: #260e7d;
+    -fx-font-style: italic;
+    -fx-font-size: 18.0px;
+}
+
+.instruction-text-2 {
+    -fx-fill: #250e82;
+    -fx-font-style: italic;
+    -fx-font-size: 19.0px;
+}
+
+.instruction-text-3 {
+    -fx-fill: #260e7d;
+    -fx-font-style: italic;
+    -fx-font-size: 21.0px;
+}
+
+.exit-button {
+    -fx-background-color: #BF092F;
+    -fx-text-fill: #fbf4f4;
+    -fx-font-size: 19.0px;
+    -fx-font-weight: bold;
+}
+
+.exit-button:hover {
+    -fx-background-color: #A00727;
+}
